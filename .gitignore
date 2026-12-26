@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# CUDA / C++ build artifacts & profiler traces
+*.o
+*.so
+*.cubin
+*.ptx
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+build/
+
+# Model weights & large checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+models/
+weights/
+
+# Third-party research paper PDFs (kept locally; run scripts/download_papers.py to fetch)
+lectures/*/papers/*.pdf
+
+# macOS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.env
